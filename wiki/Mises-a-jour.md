@@ -9,8 +9,9 @@
 - Durulm, le tourbillon de terre : il s'enfonce, emporte l'ennemi et laisse un trou.
 - Zarolun, le nuage de foudre : il suit ce qu'on vise et lance des éclairs. On peut marcher en même temps.
 
-**Neuf styles pour l'interface**
-- De nouvelles barres de vie, de mana et d'endurance, et un cadre avec le nom, la classe et le niveau. Le style se choisit dans les options graphiques.
+**Neuf thèmes pour l'interface, en trois versions chacun**
+- Sobre, feu, plante, lumière, ombre, vent, eau, terre et glace. Chaque thème existe en version sobre et élégante, fidèle aux images, ou libre. Tout se choisit dans les options graphiques.
+- Le thème change les barres de vie, de mana et d'endurance, le cadre avec le nom, la classe et le niveau, et tous les menus. Rien ne change de place.
 - De nouvelles icônes, des onglets plus lisibles, une interface de marmite plus petite aux textes plus grands.
 
 **La récolte**
